@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UIAddon>
+  <Name>GhostFinderFR</Name>
+  <AutoStart>true</AutoStart>
+  <Form href="MainForm.(WidgetForm).xdb#xpointer(/WidgetForm)"/>
+  <ScriptFileRefs>
+    <Item href="Scripts/Main.lua"/>
+  </ScriptFileRefs>
+  <author>Codex</author>
+  <revision>1.0.0</revision>
+  <localizedNameFileRef href="name.txt"/>
+  <localizedDescFileRef href="desc.txt"/>
+</UIAddon>

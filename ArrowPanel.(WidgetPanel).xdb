@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetPanel>
+  <Name>ArrowPanel</Name>
+  <Priority>9000</Priority>
+  <BackLayer href="Transparent.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)"/>
+  <FrontLayer href=""/>
+  <Children>
+    <Item href="ArrowLine.(WidgetPanel).xdb#xpointer(/WidgetPanel)"/>
+    <Item href="Arrow.(WidgetTextView).xdb#xpointer(/WidgetTextView)"/>
+  </Children>
+  <Placement>
+    <QuantumScale>false</QuantumScale>
+    <X>
+      <Align>WIDGET_ALIGN_CENTER</Align>
+      <Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+      <Pos>0</Pos>
+      <HighPos>0</HighPos>
+      <Size>260</Size>
+    </X>
+    <Y>
+      <Align>WIDGET_ALIGN_LOW</Align>
+      <Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+      <Pos>0</Pos>
+      <HighPos>0</HighPos>
+      <Size>520</Size>
+    </Y>
+  </Placement>
+  <Visible>false</Visible>
+  <Enabled>true</Enabled>
+  <TransparentInput>true</TransparentInput>
+  <PickChildrenOnly>true</PickChildrenOnly>
+  <clipContent>false</clipContent>
+</WidgetPanel>
